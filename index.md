@@ -1,81 +1,67 @@
 # Emberset Privacy Policy
 
-Effective date: November 17, 2026
+Effective December 18, 2026
 
-Emberset is designed to keep your workout information private and under your control. This policy describes how the Emberset iOS and iPadOS app handles information.
+Emberset saves your training data on your iPhone or iPad. You can log workouts offline without creating an account. Emberset doesn’t automatically sync your history between devices or upload it to the developer.
 
-## Information stored by Emberset
+## What stays on your device
 
-Information you enter into or import into Emberset is stored locally on your device. This may include:
+Emberset stores the information you enter or import, including workouts, exercise history, records, bodyweight, templates, training blocks, goals and notes. It also saves your preferences, equipment settings, custom exercises, muscle contributions and exercise photos.
 
-- Workouts, completed sets, exercise history, and personal records
-- Workout templates, training blocks, goals, progression settings, and notes
-- Custom exercises, equipment and plate-calculator settings, and muscle-contribution profiles
-- Bodyweight entries and other training measurements
-- App settings and preferences
-- Workout history you choose to import from Strong
+The app calculates progress and training estimates on your device. Built-in exercise illustrations and instructions are included in the app. Viewing them doesn’t send your workout information to an exercise content provider.
 
-Emberset does not require an account. Your workout information is processed on your device and is not automatically uploaded to the developer or an Emberset server. Emberset does not currently offer automatic cloud synchronization of workout history between devices.
+Emberset has no ads, third-party analytics or tracking services. The developer doesn’t sell personal information or use your training data for advertising.
 
-## Data collection and tracking
+## Exercise photos
 
-Emberset does not include advertising, third-party analytics, or third-party tracking services. The developer does not sell your personal information or use your workout data for advertising.
+When you choose an image from Photos or Files, Emberset saves a copy for the exercise. You can replace or remove it in the exercise menu. Removing that copy doesn’t delete the original in Photos or Files, or change copies in backups you’ve already saved.
 
-The developer cannot access the workout or bodyweight information you store in Emberset unless you choose to send that information, for example in a support message or exported file.
+If an image is stored in the cloud, your device or file provider may download it when you choose it.
 
-The app includes bundled exercise illustrations and guidance; it does not need to send your workout information to the exercise-media provider to display them.
+## Notifications and Live Activities
 
-## App Store purchases and subscriptions
+Emberset schedules rest alerts and unfinished workout reminders on your device. Depending on your settings, notifications and Live Activities can show workout or timer details on the Lock Screen and Dynamic Island. Other people who can see your screen may see these details.
 
-Optional Emberset Pro subscriptions are purchased and managed through Apple's App Store and StoreKit. Apple processes billing, subscription transactions, renewals, and refunds under Apple's own terms and privacy policies.
+You can change reminder settings in Emberset and manage notifications and Live Activities in the device’s Settings app.
 
-Emberset checks purchase information provided by Apple to determine whether Pro features are available. The developer may receive subscription and sales information made available by Apple through App Store Connect, but does not receive your payment-card details from Emberset.
+## Programs, imports and sharing
 
-Deleting your workout data or uninstalling Emberset does not automatically cancel an App Store subscription. You can manage subscriptions through your Apple Account settings.
+Emberset reads Strong workout exports, training programs and Emberset backups on your device. You can import a program from a JSON file or paste its text.
 
-## Rest notifications and Live Activities
+When you export a training block, the file can include workout names, exercises, targets, weights, linked goals, setup notes and progression settings. The contents depend on the format and export options. A program file doesn’t include your completed workout history or personal exercise photos.
 
-Rest-timer notifications are scheduled on your device. If enabled, Emberset can show rest progress and relevant workout information in notifications, on the Lock Screen, and in the Dynamic Island through a Live Activity.
+If you choose to use an outside service to convert a routine, you decide what to send. Copying the formatting instructions in Emberset doesn’t send that service your training data. Anything you share with another app or service is subject to its own privacy practices.
 
-What other people can see depends on your device's notification, Lock Screen, and Live Activity settings. Emberset does not send workout information to the developer when displaying these features.
+## Backups and recovery
 
-## Imports, backups, and exported files
+An Emberset backup can include your workout history, templates, bodyweight, notes, exercise settings, preferences and exercise photos. If you have photos, **Include Exercise Photos** is on by default when you export a backup. You can switch it off for that export.
 
-You can import workout history from a Strong CSV file or restore an Emberset backup. These files are processed on your device.
+Before replacing data during a restore, Emberset saves a local recovery copy. This can include photos even if the file you’re restoring doesn’t contain any. Exporting a recovery copy without photos leaves the local recovery copy unchanged.
 
-You can export an Emberset backup containing workouts, templates, exercise settings, bodyweight entries, notes, and supported preferences. You choose where to save or share it. Once you export a file, the service you choose (such as Files, iCloud Drive, email, or another app) handles that copy under its own privacy practices.
+You choose where exported files go. Check their contents before sharing them. Anyone with access to a backup may be able to read the information in it. Files, iCloud Drive, email and other services handle the copies you send to them under their own policies.
 
-Before replacing local data during a restore, Emberset may create an on-device recovery backup to help protect your existing records. Previously exported backups are not deleted when you delete information within Emberset.
+Depending on your settings, Apple may also include app data in device backups. Protect your device and the places where you save backups.
 
-Depending on your device and backup settings, Apple may include Emberset's locally stored information in an iPhone, iPad, or iCloud device backup.
+## Purchases
 
-## Support messages
+Apple handles Emberset Pro purchases, billing, renewals and refunds. Emberset checks purchase information from Apple to determine whether you have Pro access. Apple may provide sales and subscription reports to the developer. Emberset doesn’t provide the developer with your payment card details.
 
-If you email support, the developer receives the email address, message, and any files or screenshots you choose to include. This information is used to respond to your request. Please avoid attaching complete workout backups unless they are specifically needed for troubleshooting and you are comfortable sharing their contents.
+Manage subscriptions in your Apple Account settings. Deleting your training data or the app doesn’t cancel a subscription.
 
-## Data retention and deletion
+## Deleting data
 
-Your workout information remains on your device until you change or delete it, choose **Delete All Data** in Emberset, or remove the app and its associated data.
+Your current training records stay on the device until you edit, delete or replace them, or delete the app and its data. **Settings → Data & Privacy → Delete All Data** removes stored training records, personal exercise photos and local recovery copies. Some interface preferences may remain.
 
-**Delete All Data** removes the app's stored training records and related model-backed information. Some interface preferences may remain. It does not delete backup files you previously exported, change iOS permission settings, or cancel an App Store subscription.
+This action doesn’t change device permissions, delete exported files or erase copies previously shared with others. Manage those copies where you saved or sent them.
 
-## Security
+## Contact and support
 
-Emberset relies on iOS and iPadOS data-protection and device-security features. Protect access to your device and any exported backup files, especially if they contain detailed personal training or bodyweight information.
+If you email support, the developer receives your email address, message and any attachments you send and uses them to help with your request. Check screenshots for private details and avoid sending full backups unless they’re needed and you’re comfortable sharing the contents.
 
-## Website hosting
+These pages are hosted on GitHub Pages. GitHub may process information about website visits, such as IP addresses, for security purposes. See the [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
-This privacy-policy page is hosted by GitHub Pages. GitHub may process technical information about visits to this website, including IP addresses for security purposes, under [GitHub's Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). This website is separate from Emberset's on-device workout storage.
+If the app’s data practices change, this page will be updated with a revised effective date.
 
-## Changes to this policy
+For privacy questions, contact Rory Hector at [drove-domain9a@icloud.com](mailto:drove-domain9a@icloud.com).
 
-This policy may be updated when Emberset's features or data practices change. Updates will appear here with a revised effective date.
-
-## Contact
-
-For privacy questions, contact:
-
-Rory Hector  
-[drove-domain9a@icloud.com](mailto:drove-domain9a@icloud.com)
-
-For general help, see [Emberset Support](https://rhecto1.github.io/emberset-support/).
+[Emberset Support](https://rhecto1.github.io/emberset-support/)
